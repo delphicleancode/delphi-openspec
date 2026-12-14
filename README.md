@@ -20,7 +20,7 @@
 
 Integrations with payment platforms and services (Asaas, MercadoPago, Cielo, PagSeguro, D4sign, Webstore, MelhorEnvio, Groq)
 
-**[i9DBTools](https://www.inovefast.com.br/i9dbTools/)**
+**[i9DBTools](https://i9dbtools.inovefast.com.br)**
 
 Manage MySQL, PostgreSQL, Firebird and SQLite in one place, with AI to generate and explain SQL in natural language, optimize queries and create Brazilian fake data in seconds.
 

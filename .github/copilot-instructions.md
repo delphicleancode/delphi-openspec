@@ -148,7 +148,7 @@ When creating new features, follow the layered architecture:
 - **UPSERT:** `INSERT ... ON CONFLICT (col) DO UPDATE SET ...` — native to PostgreSQL.
 - **JSONB:** Use for semi-structured data. Cast in SQL with `::jsonb`. Indexable with GIN.
 - **ENUM Types:** `CREATE TYPE status AS ENUM (...)` mapped to Pascal enum via string constants.
-- **Functions:** Return value or table — `SELECT * FROM fn_nome(...)`. Procedures (PG 11+): `CALL sp_nome(...)`.
+- **Functions:** Return value or table — `SELECT * FROM fn_name(...)`. Procedures (PG 11+): `CALL sp_name(...)`.
 - **Metadata:** Use `information_schema.tables` / `information_schema.columns` (not `RDB$`).
 - **Anti-patterns:** ❌ `SERIAL` (use `IDENTITY`), ❌ `SELECT *` in large tables, ❌ N+1 queries, ❌ JSON as TEXT (use `JSONB`).
 
@@ -159,7 +159,7 @@ When creating new features, follow the layered architecture:
 - **UPSERT:** `INSERT ... ON DUPLICATE KEY UPDATE name = VALUES(name)` — native to MySQL.
 - **JSON:** Native `JSON` type (MySQL 5.7+). `->>`/`JSON_EXTRACT` operators. Index via Generated Column.
 - **Engine:** `InnoDB` ALWAYS (never MyISAM). Need FK and transactions.
-- **Procedures:** `CALL sp_nome(...)`. Functions: `SELECT fn_nome(...)`. `SIGNAL SQLSTATE` for errors.
+- **Procedures:** `CALL sp_name(...)`. Functions: `SELECT fn_name(...)`. `SIGNAL SQLSTATE` for errors.
 - **Anti-patterns:** ❌ `utf8` (use `utf8mb4`), ❌ `RETURNING` (use `LAST_INSERT_ID()`), ❌ MyISAM, ❌ N+1 queries.
 
 ### Intraweb Framework

@@ -1,4 +1,4 @@
-# Supported Ai Tools
+# Supported AI Tools
 
 | Tool | Copy alongside AGENTS.md | Invocation |
 |---|---|---|

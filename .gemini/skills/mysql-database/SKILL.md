@@ -27,7 +27,7 @@ FConnection.TxOptions.Isolation := xiReadCommitted;
 - **native UPSERT** — `INSERT ... ON DUPLICATE KEY UPDATE`
 - **Native JSON** — `JSON` type with `->>`/`JSON_EXTRACT` operators (MySQL 5.7+)
 - **InnoDB ALWAYS** — never MyISAM in new projects (needs FK and transactions)
-- **Stored Procedures** — `CALL sp_nome(...)` for procedures, `SELECT fn_nome(...)` for functions
+- **Stored Procedures** — `CALL sp_name(...)` for procedures, `SELECT fn_name(...)` for functions
 - **Explicit transactions** — `StartTransaction/Commit/Rollback`, supports `SAVEPOINT`
 - **COLLATE** — `utf8mb4_unicode_ci` for correct case-insensitive comparison
 - **Metadata via `information_schema`** — use `DATABASE()` for current schema

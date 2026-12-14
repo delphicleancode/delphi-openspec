@@ -113,7 +113,7 @@ Use openspec/specs for approved behavior and openspec/changes/CHANGE for proposa
 
 [Worked example](examples/workflow.md) · [Methodology reference](https://github.com/Fission-AI/OpenSpec) · [Changelog](CHANGELOG.md)
 
-[Ai Ignore Strategy](docs/ai-ignore-strategy.md) · [Architecture](docs/architecture.md) · [Commands](docs/commands.md) · [Delphi Conventions](docs/delphi-conventions.md) · [Faq](docs/faq.md) · [Getting Started](docs/getting-started.md) · [Installation](docs/installation.md) · [Supported Ai Tools](docs/supported-ai-tools.md) · [Testing](docs/testing.md) · [Troubleshooting](docs/troubleshooting.md) · [Workflows](docs/workflows.md)
+[AI Ignore Strategy](docs/ai-ignore-strategy.md) · [Architecture](docs/architecture.md) · [Commands](docs/commands.md) · [Delphi Conventions](docs/delphi-conventions.md) · [FAQ](docs/faq.md) · [Getting Started](docs/getting-started.md) · [Installation](docs/installation.md) · [Supported AI Tools](docs/supported-ai-tools.md) · [Testing](docs/testing.md) · [Troubleshooting](docs/troubleshooting.md) · [Workflows](docs/workflows.md)
 
 ## Run the discount example
 

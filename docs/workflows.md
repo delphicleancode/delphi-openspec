@@ -1,0 +1,45 @@
+# Workflows
+
+Use openspec/specs for approved behavior and openspec/changes/CHANGE for proposals and evidence. Start with an empty baseline for a new application.
+
+## /dops:explore
+
+Follow a user action from DFM events through inherited forms, uses and DataModules to SQL. Separate observations from hypotheses. For new code record the empty starting state.
+
+**Example** — Trace the discount edit through OnExit to the order total.
+
+## /dops:baseline
+
+Create specs/FEATURE/spec.md from observed contracts and characterization tests. Assign stable AC IDs. Record unknowns and preserve existing approved specifications.
+
+**Example** — AC-01 records the existing total for an order with zero discount.
+
+## /dops:propose
+
+Write proposal.md and delta.md under changes/CHANGE. Separate ADDED, MODIFIED, REMOVED and preserved requirements. Include old and new results and a test for each change.
+
+**Example** — Add a line discount while preserving the zero discount total.
+
+## /dops:impact
+
+Compare the delta with the baseline. Trace callers, published properties, inherited DFM names, DataModule field bindings and SQL migrations. Document rollback in design.md and order tests in tasks.md.
+
+**Example** — Check every caller of CalculateTotal and a persistent TCurrencyField.
+
+## /dops:apply
+
+Run characterization tests first. Implement one delta at a time, preserving unaffected signatures and file formats. Keep the baseline unchanged until verification. Record task outcomes.
+
+**Example** — Add a calculation overload and keep existing callers compiling.
+
+## /dops:verify
+
+Rebuild applications and tests. Check the delta and baseline against fresh results. Exercise inherited forms separately. Record evidence per ID and block archival on failed or pending checks.
+
+**Example** — Compare totals for zero, ten and invalid eleven percent discounts.
+
+## /dops:archive
+
+Require matching passing evidence for all changed and preserved IDs. Check for concurrent baseline edits. Merge the delta by ID into specs/FEATURE/spec.md and retain removal history. Move the complete change to changes/archive/YYYY-MM-DD-CHANGE without overwriting an archive.
+
+**Example** — Keep AC-01 unchanged and archive the approved line discount delta.
